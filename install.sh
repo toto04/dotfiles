@@ -1,5 +1,5 @@
 #!/bin/bash
-git clone https://github.com/you/dotfiles ~/.dotfiles
+git clone https://github.com/toto04/dotfiles ~/.dotfiles
 
 DOTFILES_LINE='source ~/.dotfiles/zsh/functions.zsh'
 
